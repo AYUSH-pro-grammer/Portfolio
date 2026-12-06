@@ -7,6 +7,7 @@
 
 }
 .stackHeading{
+    font-size: 2em;
     font-weight: 500;
 
 }
@@ -108,6 +109,7 @@
     justify-content: end;
 }
 .niewmoveTExtTECH{
+    display: block;
     font-weight: 300;
     padding-right: 30px;
     font-size: 16px;

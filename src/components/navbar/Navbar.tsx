@@ -5,13 +5,13 @@ import { Link, useLocation } from 'react-router-dom';
 import Lottie, { type LottieRefCurrentProps } from 'lottie-react';
 
 
-import { useRef } from 'react';
+import { useEffect, useRef } from 'react';
 
 
 import nav from '../../assets/json/nav.json'
 
 import arrowNav from '../../assets/json/arrowNav.json'
-import Scan from '../../assets/json/Scan.json'
+import { useLazyJson } from '../../lib/useLazyJson'
 
 import { useState } from 'react'
 
@@ -31,6 +31,7 @@ const Navbar = () => {
       const lottieRef2 = useRef<LottieRefCurrentProps | null>(null);
       const lottieRef3 = useRef<LottieRefCurrentProps | null>(null);
       const userIconRef = useRef<LottieRefCurrentProps | null>(null);
+      const Scan = useLazyJson(() => import('../../assets/json/Scan.json'));
  
 
     const { pathname } = useLocation()
@@ -46,6 +47,15 @@ const Navbar = () => {
 
 
     const [isSidebar, changeSidebar] = useState(false)
+
+    // Close the phone menu with Escape, and whenever the page changes.
+    useEffect(() => {
+        if (!isSidebar) return
+        const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') changeSidebar(false) }
+        window.addEventListener('keydown', onKey)
+        return () => window.removeEventListener('keydown', onKey)
+    }, [isSidebar])
+    useEffect(() => { changeSidebar(false) }, [pathname])
 
     function toggleSidebar(){
         changeSidebar(!isSidebar)
@@ -66,7 +76,7 @@ const Navbar = () => {
 <nav className='contofNavCont'>
        <nav className='navbar-cont'>
         <div className='navbar-header'>
-            <div className='navbar-image' 
+            <div className='navbar-image' aria-hidden='true' 
             
 
 
@@ -77,20 +87,20 @@ const Navbar = () => {
             >
 
 
-                 <Lottie
+                 {Scan && <Lottie
                             lottieRef={userIconRef}
                             animationData={Scan}
                             loop={false}
 
                             className='animntionNAVlottiAb'
-                        />
+                        />}
 
 
             </div>
 
             <div className='navbar-header-titles'>
-                <h4 className='navbar-title-one'>Ayush Kumar</h4>
-                <h6 className='navbar-title-two'>Software Dev.</h6>
+                <p className='navbar-title-one'>Ayush Kumar</p>
+                <p className='navbar-title-two'>Software Dev.</p>
             </div>
 
         </div>
@@ -108,7 +118,7 @@ const Navbar = () => {
 
 <Link to="/" className='NoListStyle'>
             <div className='navbar-links-element' onClick={()=>changeSidebar(false)}>
-                <h4 className='navbar-icons-title'>Home</h4>
+                <span className='navbar-icons-title'>Home</span>
                 {dots[0] ? <div className='navbar-dot'></div>: <div></div> }
 
             </div>
@@ -118,7 +128,7 @@ const Navbar = () => {
 <Link to="/about" className='NoListStyle'>
 
             <div className='navbar-links-element'onClick={()=>changeSidebar(false)}>
-                <h4 className='navbar-icons-title'>About</h4>
+                <span className='navbar-icons-title'>About</span>
                 {dots[1] ? <div className='navbar-dot'></div>: <div></div> }
 
             </div>
@@ -131,7 +141,7 @@ const Navbar = () => {
 <Link to="/projects" className='NoListStyle'>
 
   <div className='navbar-links-element' onClick={()=>changeSidebar(false)} >
-                <h4 className='navbar-icons-title'>Projects</h4>
+                <span className='navbar-icons-title'>Projects</span>
                 {dots[2] ? <div className='navbar-dot'></div>: <div></div> }
 
             </div>
@@ -142,7 +152,7 @@ const Navbar = () => {
 <Link to="/stack" className='NoListStyle'>
 
             <div className='navbar-links-element' onClick={()=>changeSidebar(false)} >
-                <h4 className='navbar-icons-title'>Stack</h4>
+                <span className='navbar-icons-title'>Stack</span>
                 {dots[3] ? <div className='navbar-dot'></div>: <div></div> }
             </div>
 
@@ -154,7 +164,7 @@ const Navbar = () => {
 
 
             <div className='navbar-links-element' onClick={()=>changeSidebar(false)} >
-                <h4 className='navbar-icons-title'>Contact</h4>
+                <span className='navbar-icons-title'>Contact</span>
                 {dots[4] ? <div className='navbar-dot'></div>: <div></div> }
             </div>
 
@@ -162,7 +172,7 @@ const Navbar = () => {
 
 <Link to="/blog" className='NoListStyle'>
             <div className='navbar-links-element' >
-                <h4 className='navbar-icons-title'>Blog</h4>
+                <span className='navbar-icons-title'>Blog</span>
                 <span className='navbar-blog-arrow' aria-hidden="true">↗</span>
             </div>
 </Link>
@@ -183,7 +193,7 @@ const Navbar = () => {
     
 
                 <div className='navbar-links-element OneElement' >
-                <h4 className='navbar-icons-title'>Email</h4>
+                <span className='navbar-icons-title'>Email</span>
                     <div className='animntionNAVlotti OneANi '>
                         <Lottie
                             lottieRef={lottieRef1}
@@ -204,7 +214,7 @@ const Navbar = () => {
 
 
             <div className='navbar-links-element TwoElement' >
-                <h4 className='navbar-icons-title'>Github</h4>
+                <span className='navbar-icons-title'>Github</span>
 
 
                     <div className='animntionNAVlotti TwoANi'>
@@ -228,7 +238,7 @@ const Navbar = () => {
 
 
   <div className='navbar-links-element ThreeElement'  >
-                <h4 className='navbar-icons-title'>Linkedin</h4>
+                <span className='navbar-icons-title'>Linkedin</span>
 
 
                                     <div className='animntionNAVlotti ThreeANi'>
@@ -272,18 +282,25 @@ const Navbar = () => {
     
  </nav>
 
-<nav className='navForMobile'>
-    <h1 className='navbarMobileTitles'>Ayush</h1>
+<nav className='navForMobile' aria-label='Main'>
+    <Link to='/' className='NoListStyle navbarMobileTitles'>Ayush</Link>
 
-    <h1 className='navbarMobileTitles' onClick={()=>{toggleSidebar()}}>≡</h1>
+    <button
+        type='button'
+        className='navbarMobileTitles navbarMenuButton'
+        aria-label='Open menu'
+        aria-expanded={isSidebar}
+        aria-controls='mobile-menu'
+        onClick={toggleSidebar}
+    >≡</button>
 </nav>
 
 
 
 
-<nav className={isSidebar ? 'SideBarNav': 'hideSidebar'}>
+<nav id='mobile-menu' className={isSidebar ? 'SideBarNav': 'hideSidebar'} aria-label='Menu'>
 
-<h2 className='sidebarNavCancal' onClick={()=>{toggleSidebar()}}>╳</h2>
+<button type='button' className='sidebarNavCancal' aria-label='Close menu' onClick={toggleSidebar}>╳</button>
 
 <div className='sidebarLinks'>
 
@@ -293,7 +310,7 @@ const Navbar = () => {
 <Link to="/" className='NoListStyle'>
 
             <div className='navbar-links-element' onClick={()=>changeSidebar(false)}>
-                <h4 className='navbar-icons-title'>Home</h4>
+                <span className='navbar-icons-title'>Home</span>
                 {dots[0] ? <div className='navbar-dot'></div>: <div></div> }
 
             </div>
@@ -304,7 +321,7 @@ const Navbar = () => {
 <Link to="/about" className='NoListStyle'>
 
                      <div className='navbar-links-element'onClick={()=>changeSidebar(false)}>
-                <h4 className='navbar-icons-title'>About</h4>
+                <span className='navbar-icons-title'>About</span>
                 {dots[1] ? <div className='navbar-dot'></div>: <div></div> }
             </div>
       
@@ -316,7 +333,7 @@ const Navbar = () => {
 <Link to="/projects" className='NoListStyle'>
 
             <div className='navbar-links-element' onClick={()=>changeSidebar(false)} >
-                <h4 className='navbar-icons-title'>Projects</h4>
+                <span className='navbar-icons-title'>Projects</span>
                 {dots[2] ? <div className='navbar-dot'></div>: <div></div> }
 
             </div>
@@ -329,7 +346,7 @@ const Navbar = () => {
 
 
             <div className='navbar-links-element' onClick={()=>changeSidebar(false)} >
-                <h4 className='navbar-icons-title'>Stack</h4>
+                <span className='navbar-icons-title'>Stack</span>
                 {dots[3] ? <div className='navbar-dot'></div>: <div></div> }
             </div>
 
@@ -340,14 +357,14 @@ const Navbar = () => {
 
 
             <div className='navbar-links-element' onClick={()=>changeSidebar(false)} >
-                <h4 className='navbar-icons-title'>Contact</h4>
+                <span className='navbar-icons-title'>Contact</span>
                 {dots[4] ? <div className='navbar-dot'></div>: <div></div> }
             </div>
 </Link>
 
 <Link to="/blog" className='NoListStyle'>
             <div className='navbar-links-element' onClick={()=>changeSidebar(false)} >
-                <h4 className='navbar-icons-title'>Blog</h4>
+                <span className='navbar-icons-title'>Blog</span>
                 <span className='navbar-blog-arrow' aria-hidden="true">↗</span>
             </div>
 </Link>

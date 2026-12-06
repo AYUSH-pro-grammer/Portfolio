@@ -374,3 +374,34 @@ display:block;
     color: #8a5a00;
     white-space: nowrap;
 }
+
+/* Small phones: the boxed title and section headings were wider than a 320-375 px screen. */
+@media screen and (max-width: 480px){
+  .title-wrapper{
+    max-width: calc(100% - 5vw);
+  }
+  .title{
+    letter-spacing: 4px;
+    min-width: 0;
+  }
+  .title .shuffle-parent{
+    font-size: 48px;
+  }
+  .compoentTitle{
+    font-size: 32px;
+    letter-spacing: 2px;
+    padding-left: 16px;
+    overflow-wrap: anywhere;
+  }
+}
+@media screen and (max-width: 360px){
+  .title-wrapper{
+    margin: 16px 12px;
+  }
+  .title{
+    letter-spacing: 2px;
+  }
+  .title .shuffle-parent{
+    font-size: 40px;
+  }
+}

@@ -172,7 +172,8 @@ const data = tableOfContent;
 <div className="title-wrapper">
 
 
-   <div className="title">
+   <h1 className="sr-only">Drone: an F450 quadcopter build with a KK2.1 flight controller</h1>
+   <div className="title" aria-hidden="true">
 
 
 <Shuffle

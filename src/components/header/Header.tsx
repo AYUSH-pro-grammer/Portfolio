@@ -17,25 +17,25 @@ const Header = () => {
 
         <div className='header-navbar'>
 
-        <div className='header-heading'>
-            <h1 className='totleOfanimintion'>Hey,</h1>
+        <h1 className='header-heading'>
+            <span className='totleOfanimintion'>Hey,</span>
             
 
 
-            <div className='helloAnimintion'>
+            <span className='helloAnimintion' aria-hidden='true'>
               <Lottie
                lottieRef={newRaf}
                animationData={hello}
                loop={true}
                className='helosjkb'
               />
-            </div>
+            </span>
             
             
              
-            <h1 className='totleOfanimintion'>I'm Ayush!</h1>
+            <span className='totleOfanimintion'>I'm Ayush!</span>
 
-        </div>
+        </h1>
 
 
                             
@@ -53,20 +53,13 @@ const Header = () => {
 
       />
 
-                                <h1 className='projectAvail'>Working on something</h1>
+                                <p className='projectAvail'>Working on something</p>
 
 
                               </div>
 
 
-                              <Link to="/contact" className='NoListStyle'>
-
-        <button className='header-contact-button'>Contact Me</button>
-
-
-                    
-                                
-                    </Link>
+                              <Link to="/contact" className='NoListStyle header-contact-button'>Contact Me</Link>
 
 
                             </div>

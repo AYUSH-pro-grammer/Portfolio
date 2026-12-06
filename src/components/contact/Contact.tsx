@@ -1,7 +1,7 @@
 
 import './contact.css'
 
-import contactCat from '../../assets/json/contactCat.json'
+import { useLazyJson } from '../../lib/useLazyJson'
 import Lottie from 'lottie-react'
 
 import { Link } from 'react-router-dom'
@@ -9,6 +9,7 @@ import { useRef } from 'react'
 
 const Contact = () => {
   const CatOnref = useRef(null)
+  const contactCat = useLazyJson(() => import('../../assets/json/contactCat.json'))
   
 
   return (
@@ -20,38 +21,25 @@ const Contact = () => {
         <div className='otherCOntY'>
 
 
-        <h4 className='contactTitleO'>Do you have a project idea you'd <br />like to discuss?</h4>
+        <h2 className='contactTitleO'>Do you have a project idea you'd <br />like to discuss?</h2>
         
 
               <br />
 
 
-        <button className='conectBUtton0'>
+        <Link to="/contact" className='NoListStyle conectBUtton0'>
+          <span className='contactMeText contactMeTextuu'>Contact Me</span>
+        </Link>
 
 
-                                      <Link to="/contact" className='NoListStyle'>
+<div className='lottieContCat' aria-hidden='true'>
 
-
-            <h4 className='contactMeText contactMeTextuu '>Contact Me</h4>
-
-
-
-                    
-                                
-                    </Link>
-
-      
-        </button>
-
-
-<div className='lottieContCat'>
-
-          <Lottie
+          {contactCat && <Lottie
         lottieRef={CatOnref}
         animationData={contactCat}
         loop = {true}
 
-        />
+        />}
 
 
 

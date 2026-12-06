@@ -5,15 +5,18 @@ import { BrowserRouter as Router, Navigate, Outlet, Route, Routes } from "react-
 
 import Navbar from "./components/navbar/Navbar";
 import Home from "./pages/home/Home";
-import AboutPage from "./pages/about/AboutPage";
-import ProjectP from "./pages/projectPage/ProjectP";
-import ProjectA from "./pages/projectA/ProjectA";
-import ProjectB from "./pages/projectB/ProjectB";
-import StackPage from "./pages/stack/StackPage";
-import ContactPage from "./pages/contact/ContactPage";
 import { isBlogHost } from "./lib/blog";
+import SeoManager from "./seo/SeoManager";
+import ScrollReset from "./components/ScrollReset";
 
-// Blog pages are loaded on demand so the main portfolio stays light.
+// Only the home page ships in the main bundle; other pages load on demand.
+const AboutPage = lazy(() => import("./pages/about/AboutPage"));
+const ProjectP = lazy(() => import("./pages/projectPage/ProjectP"));
+const ProjectA = lazy(() => import("./pages/projectA/ProjectA"));
+const StackPage = lazy(() => import("./pages/stack/StackPage"));
+const ContactPage = lazy(() => import("./pages/contact/ContactPage"));
+const LegalPage = lazy(() => import("./pages/legal/LegalPage"));
+
 const Blog = lazy(() => import("./pages/blog/Blog"));
 const ProjectBlog = lazy(() => import("./pages/blog/ProjectBlog"));
 const DronePage = lazy(() => import("./pages/drone-blog/DronePage"));
@@ -22,9 +25,11 @@ function SiteLayout() {
   return (
     <div className="body0body">
       <Navbar />
-      <div className="contentOFconter">
-        <Outlet />
-      </div>
+      <main className="contentOFconter">
+        <Suspense fallback={null}>
+          <Outlet />
+        </Suspense>
+      </main>
     </div>
   );
 }
@@ -50,6 +55,8 @@ function App() {
 
   return (
     <Router>
+      <SeoManager />
+      <ScrollReset />
       <Suspense fallback={<Loading />}>
         <Routes>
           <Route element={<SiteLayout />}>
@@ -57,9 +64,11 @@ function App() {
             <Route path="/about" element={<AboutPage />} />
             <Route path="/projects" element={<ProjectP />} />
             <Route path="/ProjectA" element={<ProjectA />} />
-            <Route path="/ProjectB" element={<ProjectB />} />
+            <Route path="/ProjectB" element={<Navigate to="/projects" replace />} />
             <Route path="/stack" element={<StackPage />} />
             <Route path="/contact" element={<ContactPage />} />
+            <Route path="/privacy" element={<LegalPage kind="privacy" />} />
+            <Route path="/cookies" element={<LegalPage kind="cookies" />} />
           </Route>
 
           <Route path="/blog" element={<Blog />} />

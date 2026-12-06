@@ -62,11 +62,7 @@ export default function ProjectBlog() {
 
   useEffect(() => {
     window.scrollTo(0, 0);
-    if (project) document.title = `${project.title} · Ayush`;
-    return () => {
-      document.title = "Ayush Kumar";
-    };
-  }, [slug, project]);
+  }, [slug]);
 
   if (!project || !project.hasPage) {
     return (

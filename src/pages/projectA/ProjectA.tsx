@@ -14,12 +14,12 @@ const ProjectA = () => {
 
 <br /><br />
 <div className='projectAspace'>
-    <img src={imgA} className='imageAgoeshere' alt="" />
+    <img src={imgA} className='imageAgoeshere' alt='Advocate Manju Prajapati website home page' />
 
 
     <div className='boxyBoxforDetails'>
 
-        <h1 className='boxyboxH1'>Vision & Problem</h1>
+        <h2 className='boxyboxH1'>Vision & Problem</h2>
         <br />
         <p className='boxyboxParaa'>The client needed a strong digital presence to attract and convert potential legal clients. There was no existing SEO, branding, or structured content.</p>
 
@@ -31,7 +31,7 @@ const ProjectA = () => {
 
     <div className='boxyBoxforDetails'>
 
-        <h1 className='boxyboxH1'>My Approach</h1>
+        <h2 className='boxyboxH1'>My Approach</h2>
         <br />
         <p className='boxyboxParaa'>I integrated Google Ads and ran campaigns targeting legal queries in Noida — generating thousands of impressions and real conversions.</p>
 
@@ -44,13 +44,13 @@ const ProjectA = () => {
 
         <div className='boxyBoxforDetails'>
 
-            <h1 className='boxyboxH1 boxyboxH1b'>Innovation</h1>
+            <h2 className='boxyboxH1 boxyboxH1b'>Innovation</h2>
             <br />
             <p className='boxyboxParaa boxyboxParaab'>The client needed a strong digital presence to attract and convert potential legal clients. There was no existing SEO, branding, or structured content.</p>
 
         </div>
 
-        <img src={googleAds} className='imageWallaAds' alt="" />
+        <img src={googleAds} className='imageWallaAds' alt='Google Ads campaign results for the site' />
 
 
 
@@ -66,7 +66,7 @@ const ProjectA = () => {
 
     <div className='boxyBoxforDetails'>
 
-        <h1 className='boxyboxH1'>Design Highlights</h1>
+        <h2 className='boxyboxH1'>Design Highlights</h2>
         <br />
         <p className='boxyboxParaa'>
 
@@ -92,15 +92,13 @@ const ProjectA = () => {
 
     <div className='boxyBoxforDetails'>
 
-        <h1 className='boxyboxH1'>Outcome</h1>
+        <h2 className='boxyboxH1'>Outcome</h2>
         <br />
         <p className='boxyboxParaa'>Ranked high on Google for competitive legal keywords
 
 Drove 350,000+ impressions and 4,900+ clicks via Google Ads
 
-Helped the client gain 350+ Google reviews and consistent lead generation
-
-The success led to a second project for a niche divorce law website</p>
+Helped the client gain 350+ Google reviews and consistent lead generation</p>
 
     </div>
 

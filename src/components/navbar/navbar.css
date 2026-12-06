@@ -1,4 +1,6 @@
 .navbar-image{
+    min-width: 50px;
+    min-height: 50px;
 
     
     border-radius: 8px;
@@ -94,6 +96,8 @@
 }
 .navbar-icons-title{
     font-weight: 400;
+    display: block;
+    font-size: 1rem;
     
 }
 .navbar-dot{
@@ -107,7 +111,9 @@
 
 
 .navForMobile{
-    width:99vw;
+    width: 100%;
+    box-sizing: border-box;
+    flex: none;
     background-color: white;
     justify-content: space-between;
     align-items: center;
@@ -221,4 +227,12 @@
 .navbar-blog-arrow{
     font-size: 12px;
     color: #515151;
+}
+
+/* Keyboard focus is visible on every nav link. */
+.NoListStyle:focus-visible,
+.a:focus-visible{
+    outline: 2px solid black;
+    outline-offset: 2px;
+    border-radius: 8px;
 }

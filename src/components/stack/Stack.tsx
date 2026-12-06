@@ -16,7 +16,7 @@ const Stack = () => {
   return (
     <div className='mainStackCont'>
 
-        <h1 className='stackHeading'>Stack</h1>
+        <h2 className='stackHeading'>Stack</h2>
 
         <div className='stackWhiteBox'>
 
@@ -24,53 +24,53 @@ const Stack = () => {
 
                         <div className='techStackOnlyCont'>
                             <div className='imageBoxTechStack'>
-                                <img src={react} alt="" className='teactStackIcons'/>
+                                <img src={react} alt="React" className='teactStackIcons'/>
 
                             </div>
-                            <h4 className='headingOfTechstackTtitle'>React</h4>
+                            <p className='headingOfTechstackTtitle'>React</p>
                         </div>
 
                                                 <div className='techStackOnlyCont'>
                             <div className='imageBoxTechStack'>
-                                <img src={python} alt="" className='teactStackIcons'/>
+                                <img src={python} alt="Python" className='teactStackIcons'/>
                             </div>
-                            <h4 className='headingOfTechstackTtitle'>Python</h4>
+                            <p className='headingOfTechstackTtitle'>Python</p>
                         </div>
 
                                                 <div className='techStackOnlyCont'>
                             <div className='imageBoxTechStack'>
-                                <img src={django} alt="" className='teactStackIcons'/>
+                                <img src={django} alt="Django" className='teactStackIcons'/>
 
 
                             </div>
-                            <h4 className='headingOfTechstackTtitle'>Django</h4>
+                            <p className='headingOfTechstackTtitle'>Django</p>
                         </div>
 
                                                 <div className='techStackOnlyCont'>
                             <div className='imageBoxTechStack'>
-                                <img src={figma} alt="" className='teactStackIcons'/>
+                                <img src={figma} alt="Figma" className='teactStackIcons'/>
 
 
                             </div>
-                            <h4 className='headingOfTechstackTtitle'>Figma</h4>
+                            <p className='headingOfTechstackTtitle'>Figma</p>
                         </div>
 
                                                 <div className='techStackOnlyCont'>
                             <div className='imageBoxTechStack'>
-                                <img src={sql} alt="" className='teactStackIcons'/>
+                                <img src={sql} alt="PostgreSQL" className='teactStackIcons'/>
 
 
                             </div>
-                            <h4 className='headingOfTechstackTtitle'>PostgreSQL</h4>
+                            <p className='headingOfTechstackTtitle'>PostgreSQL</p>
                         </div>
 
                                                 <div className='techStackOnlyCont'>
                             <div className='imageBoxTechStack'>
-                                <img src={pandas} alt="" className='teactStackIcons'/>
+                                <img src={pandas} alt="Pandas" className='teactStackIcons'/>
 
 
                             </div>
-                            <h4 className='headingOfTechstackTtitle'>Pandas</h4>
+                            <p className='headingOfTechstackTtitle'>Pandas</p>
                         </div>
 
 
@@ -86,7 +86,7 @@ const Stack = () => {
 <div className='gapygap'> </div>
 
 
-                    <h4 className='niewmoveTExtTECH'>View More</h4>
+                    <span className='niewmoveTExtTECH'>View More</span>
 
                     
                                 

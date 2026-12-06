@@ -29,7 +29,7 @@ const Stack = () => {
      <div className="gapAfterStack"></div>
       <div className="contFoRStack">
         <div className="containterFORstack">
-          <h1 className="nameOFteachTackTitle">Web Development</h1>
+          <h2 className="nameOFteachTackTitle">Web Development</h2>
 
           <br />
           <br />
@@ -40,7 +40,7 @@ const Stack = () => {
                 <div className="imageForHrCONT">
                   <img src={html} className="imageForHr" alt="" />
                 </div>
-                <h1 className="titleOFstackP">HTML5</h1>
+                <h3 className="titleOFstackP">HTML5</h3>
               </div>
 
               <br />
@@ -57,7 +57,7 @@ const Stack = () => {
                 <div className="imageForHrCONT">
                   <img src={css} className="imageForHr" alt="" />
                 </div>
-                <h1 className="titleOFstackP">CSS3</h1>
+                <h3 className="titleOFstackP">CSS3</h3>
               </div>
 
               <br />
@@ -79,7 +79,7 @@ const Stack = () => {
                 <div className="imageForHrCONT">
                   <img src={js} className="imageForHr" alt="" />
                 </div>
-                <h1 className="titleOFstackP">JavaScript (ES6+)</h1>
+                <h3 className="titleOFstackP">JavaScript (ES6+)</h3>
               </div>
 
               <br />
@@ -96,7 +96,7 @@ const Stack = () => {
                 <div className="imageForHrCONT">
                   <img src={react} className="imageForHr" alt="" />
                 </div>
-                <h1 className="titleOFstackP">React</h1>
+                <h3 className="titleOFstackP">React</h3>
               </div>
 
               <br />
@@ -113,7 +113,7 @@ const Stack = () => {
                 <div className="imageForHrCONT">
                   <img src={python} className="imageForHr" alt="" />
                 </div>
-                <h1 className="titleOFstackP">Python</h1>
+                <h3 className="titleOFstackP">Python</h3>
               </div>
 
               <br />
@@ -130,7 +130,7 @@ Backend and scripting language Also used for data-related tools and automation.
                 <div className="imageForHrCONT">
                   <img src={sql} className="imageForHr" alt="" />
                 </div>
-                <h1 className="titleOFstackP">PostgreSQL</h1>
+                <h3 className="titleOFstackP">PostgreSQL</h3>
               </div>
 
               <br />
@@ -158,7 +158,7 @@ Backend and scripting language Also used for data-related tools and automation.
 
 
                 <div className="containterFORstack">
-          <h1 className="nameOFteachTackTitle">Backend & APIs</h1>
+          <h2 className="nameOFteachTackTitle">Backend & APIs</h2>
 
           <br />
 
@@ -168,7 +168,7 @@ Backend and scripting language Also used for data-related tools and automation.
                 <div className="imageForHrCONT">
                   <img src={fastapi} className="imageForHr" alt="" />
                 </div>
-                <h1 className="titleOFstackP">FastAPI</h1>
+                <h3 className="titleOFstackP">FastAPI</h3>
               </div>
 
               <br />
@@ -186,7 +186,7 @@ Backend and scripting language Also used for data-related tools and automation.
                 <div className="imageForHrCONT">
                   <img src={django} className="imageForHr" alt="" />
                 </div>
-                <h1 className="titleOFstackP">Django </h1>
+                <h3 className="titleOFstackP">Django </h3>
               </div>
 
               <br />
@@ -214,7 +214,7 @@ A popular full-stack Python web framework.
 
 
                 <div className="containterFORstack">
-          <h1 className="nameOFteachTackTitle">Design & Prototyping</h1>
+          <h2 className="nameOFteachTackTitle">Design & Prototyping</h2>
 
           <br />
 
@@ -224,7 +224,7 @@ A popular full-stack Python web framework.
                 <div className="imageForHrCONT">
                   <img src={figma} className="imageForHr" alt="" />
                 </div>
-                <h1 className="titleOFstackP">Figma</h1>
+                <h3 className="titleOFstackP">Figma</h3>
               </div>
 
               <br />
@@ -249,7 +249,7 @@ A popular full-stack Python web framework.
 <br /><br />
 
                 <div className="containterFORstack">
-          <h1 className="nameOFteachTackTitle">Development Tools</h1>
+          <h2 className="nameOFteachTackTitle">Development Tools</h2>
 
           <br />
 
@@ -259,7 +259,7 @@ A popular full-stack Python web framework.
                 <div className="imageForHrCONT">
                   <img src={vs} className="imageForHr" alt="" />
                 </div>
-                <h1 className="titleOFstackP">VS Code</h1>
+                <h3 className="titleOFstackP">VS Code</h3>
               </div>
 
               <br />
@@ -277,7 +277,7 @@ A popular full-stack Python web framework.
                 <div className="imageForHrCONT">
                   <img src={arch} className="imageForHr" alt="" />
                 </div>
-                <h1 className="titleOFstackP">Linux (Arch) </h1>
+                <h3 className="titleOFstackP">Linux (Arch) </h3>
               </div>
 
               <br />
@@ -307,7 +307,7 @@ A popular full-stack Python web framework.
 
 
                 <div className="containterFORstack">
-          <h1 className="nameOFteachTackTitle">Data & Visualization</h1>
+          <h2 className="nameOFteachTackTitle">Data & Visualization</h2>
 
           <br />
 
@@ -317,7 +317,7 @@ A popular full-stack Python web framework.
                 <div className="imageForHrCONT">
                   <img src={numpy} className="imageForHr" alt="" />
                 </div>
-                <h1 className="titleOFstackP">NumPy</h1>
+                <h3 className="titleOFstackP">NumPy</h3>
               </div>
 
 <br />
@@ -334,7 +334,7 @@ Library for numerical computing in Python.
                 <div className="imageForHrCONT">
                   <img src={pandas} className="imageForHr" alt="" />
                 </div>
-                <h1 className="titleOFstackP">Pandas </h1>
+                <h3 className="titleOFstackP">Pandas </h3>
               </div>
 <br />
           
@@ -355,7 +355,7 @@ Library for data wrangling and analysis.
                 <div className="imageForHrCONT">
                   <img src={matplotlib} className="imageForHr" alt="" />
                 </div>
-                <h1 className="titleOFstackP">Matplotlib </h1>
+                <h3 className="titleOFstackP">Matplotlib </h3>
               </div>
 
 <br />

@@ -103,6 +103,7 @@
 
 .contactForm{
     width: 90%;
+    box-sizing: border-box;
     background-color: white;
 
     border-radius: 8px;
@@ -126,6 +127,7 @@
 
 }
 .typeInputFor{
+    font-size: 16px;
     padding: 20px;
     width: 80%;
     background-color: #f7f7f7;
@@ -156,6 +158,9 @@
     font-weight: 400;
 }
 .typeInputForF{
+    box-sizing: border-box;
+    font-size: 16px;
+    font-family: inherit;
     margin: 10px
 ;
         padding: 20px;
@@ -217,4 +222,14 @@
 .arrowAnimintion{
     width: 50px;
     
+}
+.typeInputFor:focus-visible,
+.typeInputForF:focus-visible{
+    outline: 2px solid black;
+    outline-offset: 2px;
+}
+.socialLinks:focus-visible,
+.buttonHereFOru:focus-visible{
+    outline: 2px solid black;
+    outline-offset: 3px;
 }

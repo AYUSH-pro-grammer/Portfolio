@@ -15,7 +15,7 @@ const About = () => {
   return (
     <div className='aboutPageCont'>
 
-      <h1 className='aboutUsTitle'>About Me</h1>
+      <h2 className='aboutUsTitle'>About Me</h2>
 
 
 
@@ -32,7 +32,7 @@ const About = () => {
 
  <h3 className='aboutMeheadingT' >Academic Education</h3>
     <div className='aboutusDOTcombi'>
-            <h1 className='aboutusDot'>•</h1>
+            <span className='aboutusDot'>•</span>
             <p className='abutMePraatT' >
 
                           
@@ -54,7 +54,7 @@ Newton School of Technology – B.Tech CSE
 
  <h3 className='aboutMeheadingT' >Non-Formal Education</h3>
     <div className='aboutusDOTcombi'>
-            <h1 className='aboutusDot'>•</h1>
+            <span className='aboutusDot'>•</span>
             <p className='abutMePraatT' >
 
 Udemy Python Program - Coding Certification Program
@@ -78,7 +78,7 @@ March – June 2023
 
  <h3 className='aboutMeheadingT' > Experience</h3>
     <div className='aboutusDOTcombi'>
-            <h1 className='aboutusDot'>•</h1>
+            <span className='aboutusDot'>•</span>
             <p className='abutMePraatT' >
 
                           
@@ -105,7 +105,7 @@ Currently in progress
 <Link to='/about' className='viewMoreBoxY'>
 
 <div className='viewMoreBox'>
-        <h1 className='viewMoreBoxTtitle'>View More</h1>
+        <span className='viewMoreBoxTtitle'>View More</span>
 </div>
 
 </Link>

@@ -8,8 +8,6 @@ import esp32Devboard from "../assets/projectImage/esp32-devboard.webp";
 import lora from "../assets/projectImage/lora.webp";
 import cleanable from "../assets/projectImage/cleanable.webp";
 import ninjaGame from "../assets/projectImage/ninja-the-game.webp";
-import imgA from "../assets/projectImage/imgA.webp";
-import imgB from "../assets/projectImage/imgB.webp";
 import drone from "../assets/projectImage/drone.webp";
 import splitkeyboard from "../assets/projectImage/splitkeyboard.webp";
 import keycaps from "../assets/projectImage/keycaps.webp";
@@ -165,6 +163,7 @@ export const projects: Project[] = [
     status: "completed",
     featured: true,
     hasPage: true,
+    cover: "/blog/virtual-zoo/banner.webp",
     github: GH + "animal-desk",
     demo: "https://animal-desk.vercel.app",
     tech: ["Next.js", "React", "TypeScript", "Prisma", "PostgreSQL", "Tailwind", "three.js"],
@@ -180,6 +179,15 @@ export const projects: Project[] = [
       "Every photograph carries its photographer, licence and source page; No-Derivatives images are refused",
       "Sessions re-read from the database on every guarded request, so revoking a teacher takes effect on their next click",
     ],
+    video: "/blog/virtual-zoo/walkthrough.mp4",
+    gallery: [
+      pic("virtual-zoo", "home", "Home page with the featured animal"),
+      pic("virtual-zoo", "dex", "The species dex with filters"),
+      pic("virtual-zoo", "lion", "A species page: the African lion"),
+      pic("virtual-zoo", "foodweb", "The food web graph"),
+      pic("virtual-zoo", "habitats", "Habitats"),
+      pic("virtual-zoo", "map", "Map of where animals are recorded"),
+    ],
   },
   {
     slug: "algoverse",
@@ -190,7 +198,7 @@ export const projects: Project[] = [
     featured: true,
     hasPage: true,
     hasGuide: true,
-    cover: "/blog/algoverse/06-room-accepted.webp",
+    cover: "/blog/algoverse/banner.webp",
     github: GH + "bugbash-frontend",
     tech: ["Next.js", "React", "TypeScript", "FastAPI", "PostgreSQL", "Docker", "Playwright"],
     about: [
@@ -225,7 +233,7 @@ export const projects: Project[] = [
     featured: true,
     hasPage: true,
     hasGuide: true,
-    cover: "/blog/gemmo/workspace-citation.webp",
+    cover: "/blog/gemmo/banner.webp",
     github: GH + "gemmo-frontend",
     tech: ["Next.js", "React", "TypeScript", "FastAPI", "PostgreSQL", "Playwright"],
     about: [
@@ -379,7 +387,7 @@ export const projects: Project[] = [
     featured: true,
     hasPage: true,
     hasGuide: true,
-    cover: "/blog/100js/gallery-desktop.webp",
+    cover: "/blog/100js/banner.webp",
     github: GH + "100js-project",
     tech: ["Next.js", "FastAPI", "PostgreSQL", "Cloudinary", "SWR"],
     about: [
@@ -488,20 +496,9 @@ export const projects: Project[] = [
     category: "software",
     status: "completed",
     featured: true,
-    cover: imgA,
+    cover: "/blog/advocate-site/banner.webp",
     github: GH + "advocate-manju-prajapati-v2",
     demo: "https://advocatemanjuprajapati.com",
-  },
-  {
-    slug: "am-divorce-lawyer",
-    title: "AM Divorce Lawyer",
-    tagline: "A website for a divorce law firm.",
-    category: "software",
-    status: "completed",
-    featured: true,
-    cover: imgB,
-    github: GH + "Divorce-Law-Firm",
-    demo: "https://www.amdivorcelawyer.online",
   },
 
   // ───────── More hardware ─────────

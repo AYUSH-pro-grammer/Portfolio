@@ -30,6 +30,7 @@
 }
 
 .conectBUtton0{
+    display: inline-block;
     margin: 20px;
     color: white;
     border: none;
@@ -43,6 +44,7 @@
 }
 
 .contactMeText{
+    display: block;
     font-weight: 400;
 
     padding: 15px 30px 15px 30px;
@@ -78,7 +80,7 @@
         display: flex;
         justify-content: center;
         align-items: center;
-    width: 100vw 
+    width: 100%
    }
 
     
@@ -97,3 +99,8 @@
 }
 
 
+
+.conectBUtton0:focus-visible{
+    outline: 2px solid black;
+    outline-offset: 3px;
+}

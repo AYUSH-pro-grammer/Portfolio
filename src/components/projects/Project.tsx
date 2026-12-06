@@ -9,7 +9,7 @@ const top = homeSlugs.map(getProject).filter((p): p is ProjectData => !!p);
 const Project = () => {
   return (
     <div className="projectCont">
-      <h1 className="projectTitle">Projects</h1>
+      <h2 className="projectTitle">Projects</h2>
 
       <div className="projectShowCaseCont">
         <div className="projectGridInner">
@@ -17,7 +17,7 @@ const Project = () => {
             <div key={p.slug}>
               <img src={p.cover} className="imageProject" alt={p.title} loading="lazy" />
               <div className="imageContPort">
-                <h1 className="titleProjeectIMg">{p.title}</h1>
+                <h3 className="titleProjeectIMg">{p.title}</h3>
                 {p.hasPage ? (
                   <Link to={`/blog/${p.slug}`}>{p.hasGuide ? "Guide" : "View"}</Link>
                 ) : (

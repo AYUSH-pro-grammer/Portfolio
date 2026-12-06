@@ -30,37 +30,31 @@
 
 @media screen and (max-width: 999px) {
 
+/* Phones and tablets: the bar sits on top and the page scrolls below it.
+   The column is exactly one screen tall (dvh follows the mobile address bar),
+   so the window itself never scrolls and there is only one scroll area. */
+.body0body{
+    flex-direction: column;
+    flex-wrap: nowrap;
+    height: 100vh;
+    height: 100dvh;
+    overflow: hidden;
+}
+
 .contentOFconter{
-    width: 100vw;
-
+    width: 100%;
+    height: auto;
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-x: hidden;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-y: contain;
 }
 
-.dataofHereData{
-    width: 100vw;
-    justify-content: center;
-}
+
 
     
 }
 
 
-
-.dataofHereData{
-    display: flex;
-    align-items: center;
-
-    gap: 30px;
-
-    flex-wrap: wrap;
-
-    margin-top: 30px;
-    margin-bottom: 30px;
-
-    
-}
-
-.textFOoter{
-    font-weight: 300;
-    cursor: pointer;
-
-}

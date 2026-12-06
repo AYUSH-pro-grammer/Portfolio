@@ -52,7 +52,7 @@ const AboutPage = () => {
 
  <h3 className='aboutMeheadingT' >Academic Education</h3>
     <div className='aboutusDOTcombi'>
-            <h1 className='aboutusDot'>•</h1>
+            <span className='aboutusDot'>•</span>
             <p className='abutMePraatT' >
 
                           
@@ -77,7 +77,7 @@ Newton School of Technology – B.Tech CSE
 
 
         <div className='aboutusDOTcombi'>
-            <h1 className='aboutusDot'>•</h1>
+            <span className='aboutusDot'>•</span>
             <p className='abutMePraatT' >
 
                           
@@ -98,7 +98,7 @@ Newton School of Technology – B.Tech CSE
 
 
         <div className='aboutusDOTcombi'>
-            <h1 className='aboutusDot'>•</h1>
+            <span className='aboutusDot'>•</span>
             <p className='abutMePraatT' >
 
                           
@@ -122,7 +122,7 @@ Newton School of Technology – B.Tech CSE
 
  <h3 className='aboutMeheadingT' >Non-Formal Education</h3>
     <div className='aboutusDOTcombi'>
-            <h1 className='aboutusDot'>•</h1>
+            <span className='aboutusDot'>•</span>
             <p className='abutMePraatT' >
 
 Udemy Python Program - Coding Certification Program
@@ -138,7 +138,7 @@ March – June 2023
     
     <br /><br />
         <div className='aboutusDOTcombi'>
-            <h1 className='aboutusDot'>•</h1>
+            <span className='aboutusDot'>•</span>
             <p className='abutMePraatT' >
 
 YouTube & Open-Source Learning Paths
@@ -154,7 +154,7 @@ YouTube & Open-Source Learning Paths
     <br /><br />
 
             <div className='aboutusDOTcombi'>
-            <h1 className='aboutusDot'>•</h1>
+            <span className='aboutusDot'>•</span>
             <p className='abutMePraatT' >
 
 IIT Madras – School Connect Program
@@ -178,7 +178,7 @@ Oct 2024
 
  <h3 className='aboutMeheadingT' > Experience</h3>
     <div className='aboutusDOTcombi'>
-            <h1 className='aboutusDot'>•</h1>
+            <span className='aboutusDot'>•</span>
             <p className='abutMePraatT' >
 
                           

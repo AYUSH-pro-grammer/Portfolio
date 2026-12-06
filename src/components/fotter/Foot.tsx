@@ -1,32 +1,18 @@
-
+import { Link } from 'react-router-dom'
 import './foot.css'
 
 const Foot = () => {
   return (
-    <div>
-
-        <div className='dataofHereData'>
-
-
-  <h6 className='textFOoter' >© Copyright {new Date().getFullYear()} by AYUSH</h6>
-
-  <h6 className='textFOoter' >|</h6>
-
-
-<h6 className='textFOoter' >Privacy Policy &nbsp;&nbsp;&nbsp;&nbsp; Cookie Policy </h6>
-
-  <h6 className='textFOoter' >|</h6>
-
-
-
-<h6 className='textFOoter' >Created With React</h6>
-
-
-
-
-</div>
-      
-    </div>
+    <footer>
+      <div className='dataofHereData'>
+        <p className='textFOoter'>© Copyright {new Date().getFullYear()} by AYUSH</p>
+        <span className='textFOoter' aria-hidden='true'>|</span>
+        <Link to='/privacy' className='textFOoter'>Privacy Policy</Link>
+        <Link to='/cookies' className='textFOoter'>Cookie Policy</Link>
+        <span className='textFOoter' aria-hidden='true'>|</span>
+        <p className='textFOoter'>Created With React</p>
+      </div>
+    </footer>
   )
 }
 

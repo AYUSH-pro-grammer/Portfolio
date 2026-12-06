@@ -133,7 +133,7 @@ const ContactPage = () => {
 
                         </a>    
                         
-                                     <div className='socialLinks'
+                                     <a target="_blank" rel="noopener noreferrer" href="https://x.com/ayushpro1428" className='a socialLinks'
                         
                         
       onMouseEnter={() => lottieRef4.current?.play()}
@@ -142,7 +142,7 @@ const ContactPage = () => {
       >
                             <div className='contycont1'>
                                 <img src={x} className='iconsIco' alt="" />
-                                Twitter
+                                X (Twitter)
                             </div>
 
                                               <div
@@ -161,7 +161,7 @@ const ContactPage = () => {
     </div>
 
 
-                        </div>
+                        </a>
 
 
 
@@ -174,7 +174,7 @@ const ContactPage = () => {
 
 <div className='contactForm'>
 
-    <h1 className='GetinTouchL'>Get in touch</h1>
+    <h2 className='GetinTouchL'>Get in touch</h2>
     <br /><br />
     <form action="https://formsubmit.co/ayushpro1428@gmail.com" className='formFotyn' method='POST'>
 
@@ -183,20 +183,20 @@ const ContactPage = () => {
 
 
             <div className='boxForEmailIP'>
-                <label htmlFor=""  className='lalbelOnC' >Full Name</label>
+                <label htmlFor="contact-name"  className='lalbelOnC' >Full Name</label>
                 <br />
             
-                <input type="text"  className='typeInputFor' placeholder='Ayush' required name='name'/>
+                <input id="contact-name" type="text"  className='typeInputFor' placeholder='Ayush' required name='name' autoComplete='name'/>
             </div>
 
       
 
             <div className='boxForEmailIP'>
-                <label htmlFor="" className='lalbelOnC'  >Email</label>
+                <label htmlFor="contact-email" className='lalbelOnC'  >Email</label>
                 <br />
 
                 
-                <input type="email" className='typeInputFor' required name='email' placeholder='me@email.com'/>
+                <input id="contact-email" type="email" className='typeInputFor' required name='email' placeholder='me@email.com' autoComplete='email'/>
             </div>
 
 
@@ -207,7 +207,7 @@ const ContactPage = () => {
             <div className='gapBeforeMsg'></div>
 
             <div className='lowerLimitMag'>
-                <label htmlFor="">Your Message</label>
+                <label htmlFor="w3review">Your Message</label>
                 <br />
 
                 <textarea id="w3review" className='typeInputForF' name="w3review" placeholder='Type something here...'>

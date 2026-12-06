@@ -139,33 +139,6 @@ export default function Blog() {
             ))}
           </ul>
 
-          <div className="bl-side-projects">
-            {sections
-              .filter((s) => view === "all" || s.id === view)
-              .map((s) => (
-                <div key={s.id}>
-                  <p className="bl-side-label">{s.title}</p>
-                  <ul className="bl-side-list">
-                    {s.entries.map((e) => (
-                      <li key={e.key}>
-                        {e.external ? (
-                          <a href={e.href} target="_blank" rel="noopener noreferrer">
-                            {e.title} <span aria-hidden="true">↗</span>
-                          </a>
-                        ) : (
-                          <Link to={e.href}>
-                            {e.title}
-                            {e.hasGuide && (
-                              <span className="bl-side-dot" title="Has a guide" aria-label="has a guide" />
-                            )}
-                          </Link>
-                        )}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              ))}
-          </div>
         </aside>
 
         <main className="bl-main">

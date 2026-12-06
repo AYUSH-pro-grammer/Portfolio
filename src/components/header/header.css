@@ -29,6 +29,9 @@
 }
 
 .header-contact-button{
+    display: inline-block;
+    font-size: 13.33px;
+    line-height: normal;
     padding: 10px 30px 10px 30px;
     background-color: black;
     color: white;
@@ -44,14 +47,30 @@
 
 .navbarMobileTitles{
     font-weight: 400;
+    font-size: 2rem;
+    line-height: 1.15;
+    color: black;
+}
+.navbarMenuButton{
+    background: none;
+    border: none;
+    padding: 0;
+    min-width: 44px;
+    min-height: 44px;
+    cursor: pointer;
+    font-family: inherit;
 }
 .SideBarNav{
     display: flex;
-    height: 100vh;
-    width: 100vw;
-    background-color: white;
     position: fixed;
-    top: 0px;
+    inset: 0;
+    z-index: 1000;
+    box-sizing: border-box;
+    height: 100vh;
+    height: 100dvh;
+    width: 100%;
+    overflow-y: auto;
+    background-color: white;
     color: black;
     padding: 20px;
 }
@@ -63,6 +82,14 @@
     top: 20px;
     right: 20px;
     color: black;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    font-weight: 700;
+    font-family: inherit;
+    min-width: 44px;
+    min-height: 44px;
+    cursor: pointer;
 }
 .sidebarLinks{
     margin-top: 50px;
@@ -74,7 +101,8 @@
 @media screen and (max-width: 999px) {
     .header-cont{
 
-    width: 90vw;
+    width: 100%;
+    box-sizing: border-box;
     padding: 20px;
     margin-top: 0px;
 
@@ -94,6 +122,7 @@
 }
 
 .helloAnimintion{
+    display: block;
     width: 80px
 }
 .header-heading{
@@ -154,4 +183,8 @@
     display: flex;
     justify-content: center;
     align-items: center;
+}
+.header-contact-button:focus-visible{
+    outline: 2px solid black;
+    outline-offset: 3px;
 }
